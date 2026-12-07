@@ -93,7 +93,7 @@ prefix,country,region,city,source,inetnum
 172.21.86.207/32,CN,,Leshan,https://dn42.moraxyc.com/geofeed.csv,172.21.86.192/27
 172.21.86.210/32,HK,,Hong Kong,https://dn42.moraxyc.com/geofeed.csv,172.21.86.192/27
 172.21.86.212/32,US,,Columbus,https://dn42.moraxyc.com/geofeed.csv,172.21.86.192/27
-172.21.86.213/32,DE,,Nürnberg,https://dn42.moraxyc.com/geofeed.csv,172.21.86.192/27
+172.21.86.213/32,DE,,Nuremberg,https://dn42.moraxyc.com/geofeed.csv,172.21.86.192/27
 172.21.99.89/32,CN,CN-BJ,Beijing,https://xiaoxi654.dn42/objects/geofeed.csv,172.21.99.88/29
 172.21.99.90/32,CN,,,https://xiaoxi654.dn42/objects/geofeed.csv,172.21.99.88/29
 172.21.100.16/29,CN,CN-SN,Baoji,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.16/29
@@ -284,8 +284,6 @@ prefix,country,region,city,source,inetnum
 172.22.155.165/32,JP,JP-13,Tokyo,https://smokeofanarchy.ru/dn42_geofeed_v4.csv,172.22.155.160/27
 172.22.159.93/32,CN,CN-JS,Yangzhou,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.94/32,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
-172.22.159.95/32,GB,GB-ENG,Coventry,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
-172.22.159.96/32,US,US-MO,Kansas City,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.97/32,HK,,Kwai Tsing,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.98/32,NL,NL-NH,Haarlem,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.99/32,SG,SG-01,Singapore,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
@@ -300,7 +298,6 @@ prefix,country,region,city,source,inetnum
 172.22.159.108/32,FI,FI-18,Helsinki,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.109/32,DE,DE-HE,Frankfurt,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.110/32,CA,CA-QC,Beauharnois,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
-172.22.159.111/32,US,US-NY,Buffalo,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.112/32,TW,TW-TXG,Taichung,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.113/32,TR,TR-16,Bursa,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.114/32,RU,RU-MOW,Moscow,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
@@ -353,29 +350,32 @@ prefix,country,region,city,source,inetnum
 172.23.234.18/32,US,US-OR,Hillsboro,https://franta.dn42/geofeed.csv,172.23.234.16/28
 172.23.234.19/32,CZ,CZ-10,Prague,https://franta.dn42/geofeed.csv,172.23.234.16/28
 172.23.254.225/32,HK,,Hong Kong,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.226/32,US,CA,San Jose,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.227/32,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.228/32,JP,13,Tokyo,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.229/32,SG,01,Singapore,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.230/32,GB,ENG,Norwich,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.231/32,TR,34,Istanbul,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.232/32,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.233/32,SG,01,Singapore,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.234/32,DE,HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.235/32,ID,JK,Jakarta,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.236/32,TW,TPE,Taipei,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.237/32,DE,HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.238/32,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.239/32,TH,10,Bangkok,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.240/32,US,FL,Miami,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.241/32,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.242/32,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.243/32,GB,ENG,Coventry,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.244/32,JP,13,Tokyo,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.245/32,US,WA,Seattle,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.246/32,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.226/32,US,US-CA,San Jose,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.227/32,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.228/32,JP,JP-13,Tokyo,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.229/32,SG,,Singapore,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.230/32,GB,GB-ENG,Norwich,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.231/32,TR,TR-34,Istanbul,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.232/32,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.233/32,SG,,Singapore,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.234/32,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.235/32,ID,ID-JK,Jakarta,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.236/32,TW,TW-TPE,Taipei,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.237/32,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.238/32,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.239/32,TH,TH-10,Bangkok,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.240/32,US,US-FL,Miami,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.241/32,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.242/32,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.243/32,GB,GB-ENG,Coventry,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.244/32,US,US-CA,Fremont,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.245/32,US,US-WA,Seattle,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.246/32,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
 172.23.254.247/32,HK,,Hong Kong,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
-172.23.254.248/32,CA,ON,Toronto,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.248/32,CA,CA-ON,Toronto,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.249/32,TW,TW-TXG,Taichung,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.250/32,CA,CA-ON,Beauharnois,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
+172.23.254.254/32,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,172.23.254.224/27
 fd00:286:11e::/64,AQ,AMS,Amundsen-Scott,https://storage.tes286.site/dn42/geofeed.csv,fd00:286:11e::/48
 fd00:286:11e:1::/64,JP,JP-13,Tokyo,https://storage.tes286.site/dn42/geofeed.csv,fd00:286:11e::/48
 fd00:286:11e:2::/64,HK,HK,Tsuen Wan,https://storage.tes286.site/dn42/geofeed.csv,fd00:286:11e::/48
@@ -429,30 +429,33 @@ fd28:cb8f:4c92:a::/64,DE,DE-HE,Hessen,https://dn42.kskb.eu.org/files/dn42geofeed
 fd28:cb8f:4c92:b::/64,NL,NL-NH,Amsterdam,https://dn42.kskb.eu.org/files/dn42geofeed.csv,fd28:cb8f:4c92::/48
 fd28:cb8f:4c92:bbbb::/64,AQ,,Antarctica,https://dn42.kskb.eu.org/files/dn42geofeed.csv,fd28:cb8f:4c92::/48
 fd3a:b5c7:cd61::1/128,HK,,Hong Kong,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::2/128,US,CA,San Jose,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::3/128,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::4/128,JP,13,Tokyo,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::5/128,SG,01,Singapore,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::6/128,GB,ENG,Norwich,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::7/128,TR,34,Istanbul,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::8/128,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::9/128,SG,01,Singapore,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::10/128,DE,HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::11/128,ID,JK,Jakarta,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::12/128,TW,TPE,Taipei,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::13/128,DE,HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::14/128,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::15/128,TH,10,Bangkok,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::16/128,US,FL,Miami,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::17/128,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::18/128,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::19/128,GB,ENG,Coventry,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::20/128,JP,13,Tokyo,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::21/128,US,WA,Seattle,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::22/128,US,CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::2/128,US,US-CA,San Jose,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::3/128,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::4/128,JP,JP-13,Tokyo,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::5/128,SG,SG,Singapore,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::6/128,GB,GB-ENG,Norwich,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::7/128,TR,TR-34,Istanbul,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::8/128,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::9/128,SG,SG,Singapore,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::10/128,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::11/128,ID,ID-JK,Jakarta,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::12/128,TW,TW-TPE,Taipei,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::13/128,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::14/128,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::15/128,TH,TH-10,Bangkok,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::16/128,US,US-FL,Miami,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::17/128,DE,DE-HE,Frankfurt,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::18/128,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::19/128,GB,GB-ENG,Coventry,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::20/128,US,US-CA,Fremont,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::21/128,US,US-WA,Seattle,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::22/128,US,US-CA,Los Angeles,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
 fd3a:b5c7:cd61::23/128,HK,,Hong Kong,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61::24/128,CA,ON,Toronto,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
-fd3a:b5c7:cd61:1700::/64,CN,31,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::24/128,CA,CA-ON,Toronto,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::25/128,TW,TW-TXG,Taichung,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::26/128,CA,CA-ON,Beauharnois,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61::30/128,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
+fd3a:b5c7:cd61:8620::/64,CN,CN-SH,Shanghai,https://dn42.16lab.tech/geofeed.csv,fd3a:b5c7:cd61::/48
 fd42:a:b:1::1/128,DE,DE-HE,Frankfurt,https://geofeed.lutoma.dn42/geofeed.csv,fd42:a:b::/48
 fd42:a:b:4::1/128,NO,NO-50,Snåsa,https://geofeed.lutoma.dn42/geofeed.csv,fd42:a:b::/48
 fd42:a:b:10::1/128,US,US-NY,Buffalo,https://geofeed.lutoma.dn42/geofeed.csv,fd42:a:b::/48
@@ -756,18 +759,16 @@ fdea:a10b:3d3a:16::/64,SG,,Singapore,https://dn42.moraxyc.com/geofeed.csv,fdea:a
 fdea:a10b:3d3a:17::/64,CN,,Leshan,https://dn42.moraxyc.com/geofeed.csv,fdea:a10b:3d3a::/48
 fdea:a10b:3d3a:20::/64,HK,,Hong Kong,https://dn42.moraxyc.com/geofeed.csv,fdea:a10b:3d3a::/48
 fdea:a10b:3d3a:22::/64,US,,Columbus,https://dn42.moraxyc.com/geofeed.csv,fdea:a10b:3d3a::/48
-fdea:a10b:3d3a:23::/64,DE,,Nürnberg,https://dn42.moraxyc.com/geofeed.csv,fdea:a10b:3d3a::/48
+fdea:a10b:3d3a:23::/64,DE,,Nuremberg,https://dn42.moraxyc.com/geofeed.csv,fdea:a10b:3d3a::/48
 fdec:4f96:8be1::/64,CN,CN-BJ,Beijing,https://xiaoxi654.dn42/objects/geofeed.csv,fdec:4f96:8be1::/48
 fdec:4f96:8be1:100::/56,CN,CN-BJ,Beijing,https://xiaoxi654.dn42/objects/geofeed.csv,fdec:4f96:8be1::/48
 fdec:4f96:8be1:101::/64,CN,,,https://xiaoxi654.dn42/objects/geofeed.csv,fdec:4f96:8be1::/48
 fdec:4f96:8be1:102::/64,CN,CN-HL,Suihua,https://xiaoxi654.dn42/objects/geofeed.csv,fdec:4f96:8be1::/48
-fdef:fa9b:62b:f96::/64,US,US-MO,Kansas City,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f97::/64,HK,,Kwai Tsing,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f98::/64,NL,NL-NH,Haarlem,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f99::/64,SG,SG-01,Singapore,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f093::/64,CN,CN-JS,Yangzhou,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f094::/64,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
-fdef:fa9b:62b:f095::/64,GB,GB-ENG,Coventry,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f100::/64,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f101::/64,US,US-MO,Kansas City,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f102::/64,FR,FR-IDF,Paris,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
@@ -779,7 +780,6 @@ fdef:fa9b:62b:f107::/64,FR,FR-HDF,Dunkerque,https://dn42.nedifinita.com/geofeed.
 fdef:fa9b:62b:f108::/64,FI,FI-18,Helsinki,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f109::/64,DE,DE-HE,Frankfurt,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f110::/64,CA,CA-QC,Beauharnois,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
-fdef:fa9b:62b:f111::/64,US,US-NY,Buffalo,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f112::/64,TW,TW-TXG,Taichung,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f113::/64,TR,TR-16,Bursa,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f114::/64,RU,RU-MOW,Moscow,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
