@@ -113,7 +113,6 @@ prefix,country,region,city,source,inetnum
 172.21.100.194/32,NL,NL-NH,Amsterdam,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
 172.21.100.195/32,CN,CN-SN,Baoji,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
 172.21.100.196/32,DE,DE-HE,Frankfurt,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
-172.21.100.199/32,TW,TW-TPE,Taipei,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
 172.21.100.200/32,HK,CN-HK,Hong Kong,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
 172.21.100.251/32,HK,CN-HK,Hong Kong,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
 172.21.100.252/32,US,US-CA,Los Angeles,https://dn42.6700.cc/ip-geofeed.csv,172.21.100.128/25
@@ -282,8 +281,11 @@ prefix,country,region,city,source,inetnum
 172.22.155.163/32,CN,CN-HN,Hengyang,https://smokeofanarchy.ru/dn42_geofeed_v4.csv,172.22.155.160/27
 172.22.155.164/32,HK,,Hong Kong,https://smokeofanarchy.ru/dn42_geofeed_v4.csv,172.22.155.160/27
 172.22.155.165/32,JP,JP-13,Tokyo,https://smokeofanarchy.ru/dn42_geofeed_v4.csv,172.22.155.160/27
+172.22.159.92/32,MY,MY-10,Cyberjaya,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.93/32,CN,CN-JS,Yangzhou,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.94/32,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
+172.22.159.95/32,CN,CN-SH,Shanghai,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
+172.22.159.96/32,CN,CN-ZJ,Ningbo,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.97/32,HK,,Kwai Tsing,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.98/32,NL,NL-NH,Haarlem,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
 172.22.159.99/32,SG,SG-01,Singapore,https://dn42.nedifinita.com/geofeed.csv,172.22.159.64/26
@@ -724,7 +726,6 @@ fdc8:dc88:ee11:193::1/128,US,US-CA,Los Angeles,https://dn42.6700.cc/ip-geofeed.c
 fdc8:dc88:ee11:194::1/128,NL,NL-NH,Amsterdam,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
 fdc8:dc88:ee11:195::1/128,CN,CN-SN,Baoji,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
 fdc8:dc88:ee11:196::/64,DE,DE-HE,Frankfurt,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
-fdc8:dc88:ee11:199::1/128,TW,TW-TPE,Taipei,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
 fdc8:dc88:ee11:200::1/128,HK,CN-HK,Hong Kong,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
 fdc8:dc88:ee11:251::/64,HK,CN-HK,Hong Kong,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
 fdc8:dc88:ee11:252::/64,US,US-CA,Los Angeles,https://dn42.6700.cc/ip-geofeed.csv,fdc8:dc88:ee11::/48
@@ -773,8 +774,11 @@ fdec:4f96:8be1:102::/64,CN,CN-HL,Suihua,https://xiaoxi654.dn42/objects/geofeed.c
 fdef:fa9b:62b:f97::/64,HK,,Kwai Tsing,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f98::/64,NL,NL-NH,Haarlem,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f99::/64,SG,SG-01,Singapore,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
+fdef:fa9b:62b:f092::/64,MY,MY-10,Cyberjaya,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f093::/64,CN,CN-JS,Yangzhou,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f094::/64,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
+fdef:fa9b:62b:f095::/64,CN,CN-SH,Shanghai,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
+fdef:fa9b:62b:f096::/64,CN,CN-ZJ,Ningbo,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f100::/64,US,US-CA,Los Angeles,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f101::/64,US,US-MO,Kansas City,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
 fdef:fa9b:62b:f102::/64,FR,FR-IDF,Paris,https://dn42.nedifinita.com/geofeed.csv,fdef:fa9b:62b::/48
